@@ -14,14 +14,14 @@ x install kops
 
 ## Code insight
 
-Total: **3,659,742** lines of code across **13706** files in the top 5 languages.
+Total: **3,648,577** lines of code across **13628** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 3,321,895 | 818,071 | 482,325 | 13024 |
+| Go | 3,311,295 | 816,195 | 480,384 | 12947 |
 | Json | 141,613 | 0 | 1 | 57 |
-| Hcl | 79,661 | 0 | 7,741 | 81 |
-| Yaml | 69,867 | 468 | 1,464 | 462 |
+| Hcl | 79,671 | 0 | 7,742 | 81 |
+| Yaml | 69,862 | 466 | 1,463 | 461 |
 | AssemblyGAS | 24,646 | 1,949 | 3,836 | 82 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.37.0` (2026-11-10)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-06
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 16,718 · **Forks**: 4,713 · **Open issues**: 5,373 · **Contributors**: 1,522
+- **Stars**: 16,720 · **Forks**: 4,713 · **Open issues**: 5,373 · **Contributors**: 1,523
 
 ## Totals (cumulative)
 
-- **Releases**: 241 · **Merged PRs**: 11899 · **Open PRs**: 54 · **Closed issues**: 5290 · **Open issues**: 83 · **Commits**: 24892
+- **Releases**: 241 · **Merged PRs**: 11902 · **Open PRs**: 54 · **Closed issues**: 5290 · **Open issues**: 83 · **Commits**: 24898
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 100 | 13 | 5 | 4 | 164 |
-| last60d | 2026-10-06 | 2 | 225 | 23 | 8 | 8 | 376 |
-| 90d | 2026-09-06 | 2 | 263 | 27 | 11 | 8 | 469 |
-| last180d | 2026-06-08 | 9 | 527 | 43 | 24 | 12 | 1046 |
-| 360d | 2025-12-10 | 17 | 1055 | 54 | 69 | 17 | 2091 |
-| last720d | 2024-12-15 | 33 | 1554 | 54 | 185 | 19 | 3018 |
+| 30d | 2026-11-06 | 2 | 86 | 13 | 5 | 4 | 117 |
+| last60d | 2026-10-07 | 2 | 228 | 23 | 8 | 8 | 351 |
+| 90d | 2026-09-07 | 2 | 264 | 27 | 11 | 8 | 447 |
+| last180d | 2026-06-09 | 9 | 529 | 43 | 24 | 12 | 1034 |
+| 360d | 2025-12-11 | 17 | 1056 | 54 | 69 | 17 | 2064 |
+| last720d | 2024-12-16 | 33 | 1557 | 54 | 185 | 19 | 3022 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for kops lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:10:04Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:06:01Z._
