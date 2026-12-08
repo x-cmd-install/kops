@@ -1,3 +1,17 @@
+- repo: homebrew
+  srcname: kops
+  visiblename: kops
+  version: 1.37.0
+  origversion: null
+  status: newest
+  summary: Production Grade K8s Installation, Upgrades, and Management
+- repo: homebrew
+  srcname: kops
+  visiblename: kops
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Production Grade K8s Installation, Upgrades, and Management
 - repo: aur
   srcname: kops
   binname: kops
@@ -10,13 +24,6 @@
     - 9numbernine9@aur
   licenses:
     - Apache-2.0
-- repo: homebrew
-  srcname: kops
-  visiblename: kops
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Production Grade K8s Installation, Upgrades, and Management
 - repo: aur
   srcname: kops-beta-bin
   binname: kops-beta-bin
@@ -130,6 +137,20 @@
     - unicode
   categories:
     - sys-cluster
+- repo: nix_stable_25_05
+  srcname: kops_1_28
+  visiblename: kops
+  version: 1.28.7
+  origversion: null
+  status: legacy
+  summary: Easiest way to get a production Kubernetes up and running
+  maintainers:
+    - jaka@x-truder.net
+    - zimbatm@zimbatm.com
+    - diego.o.lelis@gmail.com
+    - eric@ericb.me
+  licenses:
+    - Apache-2.0
 - repo: gentoo_ovl_guru
   srcname: sys-cluster/kops-bin
   visiblename: sys-cluster/kops-bin
@@ -176,13 +197,6 @@
     - unicode
   categories:
     - sys-cluster
-- repo: homebrew
-  srcname: kops
-  visiblename: kops
-  version: 1.37.0
-  origversion: null
-  status: newest
-  summary: Production Grade K8s Installation, Upgrades, and Management
 - repo: liguros_stable
   srcname: sys-cluster/kops
   visiblename: sys-cluster/kops
@@ -508,20 +522,6 @@
   licenses:
     - Apache-2.0
 - repo: nix_stable_25_05
-  srcname: kops_1_28
-  visiblename: kops
-  version: 1.28.7
-  origversion: null
-  status: legacy
-  summary: Easiest way to get a production Kubernetes up and running
-  maintainers:
-    - jaka@x-truder.net
-    - zimbatm@zimbatm.com
-    - diego.o.lelis@gmail.com
-    - eric@ericb.me
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_05
   srcname: kops_1_30
   visiblename: kops
   version: 1.30.4
@@ -577,19 +577,6 @@
     - eric@ericb.me
   licenses:
     - Apache-2.0
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: kops
-  binname: kops
-  visiblename: kops
-  version: 1.36.2
-  origversion: 1.36.2_2
-  status: outdated
-  summary: Production Grade K8s Installation, Upgrades, and Management
-  maintainers:
-    - orphan@voidlinux.org
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_26_05
   srcname: kops
   visiblename: kops
@@ -630,6 +617,54 @@
   srcname: kops_1_32
   visiblename: kops
   version: 1.32.1
+  origversion: null
+  status: legacy
+  summary: Easiest way to get a production Kubernetes up and running
+  maintainers:
+    - zimbatm@zimbatm.com
+    - eric@ericb.me
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: kops
+  visiblename: kops
+  version: 1.36.2
+  origversion: null
+  status: outdated
+  summary: Easiest way to get a production Kubernetes up and running
+  maintainers:
+    - zimbatm@zimbatm.com
+    - eric@ericb.me
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: kops_1_36
+  visiblename: kops
+  version: 1.36.2
+  origversion: null
+  status: outdated
+  summary: Easiest way to get a production Kubernetes up and running
+  maintainers:
+    - zimbatm@zimbatm.com
+    - eric@ericb.me
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: kops_1_34
+  visiblename: kops
+  version: 1.34.3
+  origversion: null
+  status: legacy
+  summary: Easiest way to get a production Kubernetes up and running
+  maintainers:
+    - zimbatm@zimbatm.com
+    - eric@ericb.me
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: kops_1_35
+  visiblename: kops
+  version: 1.35.2
   origversion: null
   status: legacy
   summary: Easiest way to get a production Kubernetes up and running
@@ -708,3 +743,16 @@
     - APL
   categories:
     - extra/base
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: kops
+  binname: kops
+  visiblename: kops
+  version: 1.36.2
+  origversion: 1.36.2_2
+  status: outdated
+  summary: Production Grade K8s Installation, Upgrades, and Management
+  maintainers:
+    - orphan@voidlinux.org
+  licenses:
+    - Apache-2.0
