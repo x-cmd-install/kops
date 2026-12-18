@@ -14,11 +14,11 @@ x install kops
 
 ## Code insight
 
-Total: **3,660,392** lines of code across **13665** files in the top 5 languages.
+Total: **3,660,473** lines of code across **13666** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 3,318,103 | 817,222 | 480,857 | 12969 |
+| Go | 3,318,184 | 817,239 | 480,862 | 12970 |
 | Json | 141,613 | 0 | 1 | 57 |
 | Hcl | 81,549 | 0 | 7,885 | 83 |
 | Yaml | 71,845 | 492 | 1,486 | 474 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,733 · **Forks**: 4,713 · **Open issues**: 5,383 · **Contributors**: 1,528
+- **Stars**: 16,736 · **Forks**: 4,714 · **Open issues**: 5,384 · **Contributors**: 1,528
 
 ## Totals (cumulative)
 
-- **Releases**: 241 · **Merged PRs**: 11970 · **Open PRs**: 54 · **Closed issues**: 5296 · **Open issues**: 87 · **Commits**: 25070
+- **Releases**: 241 · **Merged PRs**: 11973 · **Open PRs**: 57 · **Closed issues**: 5297 · **Open issues**: 87 · **Commits**: 25076
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 105 | 17 | 5 | 7 | 230 |
-| last60d | 2026-10-18 | 2 | 259 | 27 | 10 | 13 | 476 |
-| 90d | 2026-09-18 | 2 | 316 | 31 | 13 | 14 | 599 |
-| last180d | 2026-06-20 | 8 | 563 | 44 | 24 | 18 | 1154 |
-| 360d | 2025-12-22 | 17 | 1098 | 54 | 70 | 23 | 2206 |
-| last720d | 2024-12-27 | 32 | 1612 | 54 | 187 | 24 | 3180 |
+| 30d | 2026-11-18 | 0 | 106 | 22 | 3 | 8 | 236 |
+| last60d | 2026-10-19 | 2 | 259 | 32 | 10 | 14 | 482 |
+| 90d | 2026-09-19 | 2 | 319 | 36 | 13 | 15 | 605 |
+| last180d | 2026-06-21 | 8 | 564 | 48 | 24 | 19 | 1160 |
+| 360d | 2025-12-23 | 17 | 1101 | 57 | 71 | 22 | 2212 |
+| last720d | 2024-12-28 | 32 | 1613 | 57 | 188 | 24 | 3178 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for kops lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:58:11Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:16:14Z._
