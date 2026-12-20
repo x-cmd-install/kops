@@ -1,17 +1,3 @@
-- repo: homebrew
-  srcname: kops
-  visiblename: kops
-  version: 1.37.0
-  origversion: null
-  status: newest
-  summary: Production Grade K8s Installation, Upgrades, and Management
-- repo: homebrew
-  srcname: kops
-  visiblename: kops
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Production Grade K8s Installation, Upgrades, and Management
 - repo: aur
   srcname: kops
   binname: kops
@@ -84,7 +70,7 @@
   binname: kops
   visiblename: sysutils/kops
   version: 1.37.0
-  origversion: null
+  origversion: 1.37.0_1
   status: newest
   summary: Kubernetes Operations
   maintainers:
@@ -137,20 +123,6 @@
     - unicode
   categories:
     - sys-cluster
-- repo: nix_stable_25_05
-  srcname: kops_1_28
-  visiblename: kops
-  version: 1.28.7
-  origversion: null
-  status: legacy
-  summary: Easiest way to get a production Kubernetes up and running
-  maintainers:
-    - jaka@x-truder.net
-    - zimbatm@zimbatm.com
-    - diego.o.lelis@gmail.com
-    - eric@ericb.me
-  licenses:
-    - Apache-2.0
 - repo: gentoo_ovl_guru
   srcname: sys-cluster/kops-bin
   visiblename: sys-cluster/kops-bin
@@ -197,6 +169,20 @@
     - unicode
   categories:
     - sys-cluster
+- repo: homebrew
+  srcname: kops
+  visiblename: kops
+  version: 1.37.0
+  origversion: null
+  status: newest
+  summary: Production Grade K8s Installation, Upgrades, and Management
+- repo: homebrew
+  srcname: kops
+  visiblename: kops
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Production Grade K8s Installation, Upgrades, and Management
 - repo: liguros_stable
   srcname: sys-cluster/kops
   visiblename: sys-cluster/kops
@@ -522,6 +508,20 @@
   licenses:
     - Apache-2.0
 - repo: nix_stable_25_05
+  srcname: kops_1_28
+  visiblename: kops
+  version: 1.28.7
+  origversion: null
+  status: legacy
+  summary: Easiest way to get a production Kubernetes up and running
+  maintainers:
+    - jaka@x-truder.net
+    - zimbatm@zimbatm.com
+    - diego.o.lelis@gmail.com
+    - eric@ericb.me
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_05
   srcname: kops_1_30
   visiblename: kops
   version: 1.30.4
@@ -748,11 +748,11 @@
   srcname: kops
   binname: kops
   visiblename: kops
-  version: 1.36.2
-  origversion: 1.36.2_2
-  status: outdated
+  version: 1.37.0
+  origversion: 1.37.0_1
+  status: newest
   summary: Production Grade K8s Installation, Upgrades, and Management
   maintainers:
-    - orphan@voidlinux.org
+    - gabriel@dmdutra.io
   licenses:
     - Apache-2.0
