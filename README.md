@@ -14,7 +14,7 @@ x install kops
 
 ## Code insight
 
-Total: **3,660,600** lines of code across **13666** files in the top 5 languages.
+Total: **3,660,602** lines of code across **13666** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.37.0` (2026-11-10)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-21
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 16,741 · **Forks**: 4,716 · **Open issues**: 5,384 · **Contributors**: 1,529
+- **Stars**: 16,745 · **Forks**: 4,717 · **Open issues**: 5,385 · **Contributors**: 1,529
 
 ## Totals (cumulative)
 
-- **Releases**: 241 · **Merged PRs**: 11976 · **Open PRs**: 62 · **Closed issues**: 5297 · **Open issues**: 87 · **Commits**: 25082
+- **Releases**: 241 · **Merged PRs**: 11977 · **Open PRs**: 64 · **Closed issues**: 5297 · **Open issues**: 88 · **Commits**: 25084
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 100 | 28 | 3 | 8 | 205 |
-| last60d | 2026-10-22 | 2 | 242 | 36 | 10 | 14 | 400 |
-| 90d | 2026-09-22 | 2 | 321 | 42 | 12 | 15 | 584 |
-| last180d | 2026-06-24 | 8 | 567 | 54 | 24 | 19 | 1145 |
-| 360d | 2025-12-26 | 17 | 1103 | 62 | 71 | 22 | 2212 |
-| last720d | 2024-12-31 | 32 | 1615 | 62 | 188 | 24 | 3180 |
+| 30d | 2026-11-22 | 0 | 99 | 30 | 3 | 9 | 207 |
+| last60d | 2026-10-23 | 2 | 238 | 38 | 10 | 15 | 402 |
+| 90d | 2026-09-23 | 2 | 321 | 44 | 12 | 16 | 586 |
+| last180d | 2026-06-25 | 8 | 567 | 56 | 24 | 20 | 1147 |
+| 360d | 2025-12-27 | 17 | 1104 | 64 | 71 | 23 | 2214 |
+| last720d | 2025-01-01 | 32 | 1616 | 64 | 188 | 25 | 3182 |
 
 ## Release assets
 
@@ -84,16 +84,6 @@ Lowest-scoring checks:
 | [nodeup-linux-arm64.xz](https://github.com/kubernetes/kops/releases/download/v1.37.0/nodeup-linux-arm64.xz) | 7.0 MiB | `native/linux/arm64` |
 | [nodeup-linux-arm64.xz.sha256](https://github.com/kubernetes/kops/releases/download/v1.37.0/nodeup-linux-arm64.xz.sha256) | 65 B | `native/linux/arm64` |
 
-## Distribution status
-
-Reported by **51** distros on [repology.org](https://repology.org/project/kops). **8** are ✅ on the latest upstream release, **19** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.37.0` | ✅ latest |
-| Nix unstable | `1.36.2` | ⚠️ outdated |
-| Void | `1.37.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for kops lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kops` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -103,4 +93,4 @@ Install metadata for kops lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:15:00Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:44:19Z._
