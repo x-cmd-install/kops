@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,746 · **Forks**: 4,717 · **Open issues**: 5,385 · **Contributors**: 1,529
+- **Stars**: 16,744 · **Forks**: 4,716 · **Open issues**: 5,385 · **Contributors**: 1,529
 
 ## Totals (cumulative)
 
-- **Releases**: 241 · **Merged PRs**: 11978 · **Open PRs**: 63 · **Closed issues**: 5298 · **Open issues**: 87 · **Commits**: 25086
+- **Releases**: 241 · **Merged PRs**: 11978 · **Open PRs**: 67 · **Closed issues**: 5298 · **Open issues**: 87 · **Commits**: 25086
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 97 | 29 | 3 | 9 | 209 |
-| last60d | 2026-10-24 | 2 | 236 | 37 | 10 | 15 | 404 |
-| 90d | 2026-09-24 | 2 | 320 | 43 | 12 | 16 | 588 |
-| last180d | 2026-06-26 | 8 | 563 | 55 | 24 | 20 | 1149 |
-| 360d | 2025-12-28 | 17 | 1104 | 63 | 72 | 22 | 2216 |
-| last720d | 2025-01-02 | 32 | 1612 | 63 | 189 | 24 | 3184 |
+| 30d | 2026-11-24 | 0 | 94 | 32 | 3 | 9 | 209 |
+| last60d | 2026-10-25 | 2 | 224 | 41 | 10 | 15 | 404 |
+| 90d | 2026-09-25 | 2 | 313 | 47 | 12 | 16 | 588 |
+| last180d | 2026-06-27 | 8 | 560 | 59 | 24 | 20 | 1149 |
+| 360d | 2025-12-29 | 17 | 1104 | 67 | 72 | 22 | 2216 |
+| last720d | 2025-01-03 | 32 | 1610 | 67 | 189 | 24 | 3173 |
 
 ## Release assets
 
@@ -84,16 +84,6 @@ Lowest-scoring checks:
 | [nodeup-linux-arm64.xz](https://github.com/kubernetes/kops/releases/download/v1.37.0/nodeup-linux-arm64.xz) | 7.0 MiB | `native/linux/arm64` |
 | [nodeup-linux-arm64.xz.sha256](https://github.com/kubernetes/kops/releases/download/v1.37.0/nodeup-linux-arm64.xz.sha256) | 65 B | `native/linux/arm64` |
 
-## Distribution status
-
-Reported by **51** distros on [repology.org](https://repology.org/project/kops). **8** are ✅ on the latest upstream release, **19** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.37.0` | ✅ latest |
-| Nix unstable | `1.36.2` | ⚠️ outdated |
-| Void | `1.37.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for kops lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kops` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -103,4 +93,4 @@ Install metadata for kops lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:34:21Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:45:07Z._

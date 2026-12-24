@@ -48,22 +48,22 @@ x install kops
 
 ## 流行度
 
-- **Star**: 16,746 · **Fork**: 4,717 · **开放 issue**: 5,385 · **贡献者**: 1,529
+- **Star**: 16,744 · **Fork**: 4,716 · **开放 issue**: 5,385 · **贡献者**: 1,529
 
 ## 累计统计
 
-- **发布数**: 241 · **已合并 PR**: 11978 · **开放 PR**: 63 · **已关闭 issue**: 5298 · **开放 issue**: 87 · **提交数**: 25086
+- **发布数**: 241 · **已合并 PR**: 11978 · **开放 PR**: 67 · **已关闭 issue**: 5298 · **开放 issue**: 87 · **提交数**: 25086
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 97 | 29 | 3 | 9 | 209 |
-| last60d | 2026-10-24 | 2 | 236 | 37 | 10 | 15 | 404 |
-| 90d | 2026-09-24 | 2 | 320 | 43 | 12 | 16 | 588 |
-| last180d | 2026-06-26 | 8 | 563 | 55 | 24 | 20 | 1149 |
-| 360d | 2025-12-28 | 17 | 1104 | 63 | 72 | 22 | 2216 |
-| last720d | 2025-01-02 | 32 | 1612 | 63 | 189 | 24 | 3184 |
+| 30d | 2026-11-24 | 0 | 94 | 32 | 3 | 9 | 209 |
+| last60d | 2026-10-25 | 2 | 224 | 41 | 10 | 15 | 404 |
+| 90d | 2026-09-25 | 2 | 313 | 47 | 12 | 16 | 588 |
+| last180d | 2026-06-27 | 8 | 560 | 59 | 24 | 20 | 1149 |
+| 360d | 2025-12-29 | 17 | 1104 | 67 | 72 | 22 | 2216 |
+| last720d | 2025-01-03 | 32 | 1610 | 67 | 189 | 24 | 3173 |
 
 ## Release 资产
 
@@ -84,16 +84,6 @@ x install kops
 | [nodeup-linux-arm64.xz](https://github.com/kubernetes/kops/releases/download/v1.37.0/nodeup-linux-arm64.xz) | 7.0 MiB | `native/linux/arm64` |
 | [nodeup-linux-arm64.xz.sha256](https://github.com/kubernetes/kops/releases/download/v1.37.0/nodeup-linux-arm64.xz.sha256) | 65 B | `native/linux/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/kops) 上共有 **51** 个发行版报告此项目。**8** 个 ✅ 已是最新上游版本，**19** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `1.37.0` | ✅ latest |
-| Nix unstable | `1.36.2` | ⚠️ outdated |
-| Void | `1.37.0` | ✅ latest |
-
 ## 改进这些数据
 
 kops 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `kops` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -103,4 +93,4 @@ kops 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:34:22Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T06:45:08Z._
