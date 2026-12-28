@@ -1,3 +1,17 @@
+- repo: nix_stable_25_11
+  srcname: kops_1_32
+  visiblename: kops
+  version: 1.32.1
+  origversion: null
+  status: legacy
+  summary: Easiest way to get a production Kubernetes up and running
+  maintainers:
+    - jaka@x-truder.net
+    - zimbatm@zimbatm.com
+    - diego.o.lelis@gmail.com
+    - eric@ericb.me
+  licenses:
+    - Apache-2.0
 - repo: aur
   srcname: kops
   binname: kops
@@ -77,6 +91,20 @@
     - danilo@freebsd.org
   categories:
     - sysutils
+- repo: nix_stable_24_11
+  srcname: kops_1_30
+  visiblename: kops
+  version: 1.30.1
+  origversion: null
+  status: outdated
+  summary: Easiest way to get a production Kubernetes up and running
+  maintainers:
+    - jaka@x-truder.net
+    - zimbatm@zimbatm.com
+    - diego.o.lelis@gmail.com
+    - eric@ericb.me
+  licenses:
+    - Apache-2.0
 - repo: gentoo
   srcname: sys-cluster/kops
   visiblename: sys-cluster/kops
@@ -229,6 +257,20 @@
     - unicode
   categories:
     - sys-cluster
+- repo: nix_stable_25_11
+  srcname: kops_1_31
+  visiblename: kops
+  version: 1.31.0
+  origversion: null
+  status: legacy
+  summary: Easiest way to get a production Kubernetes up and running
+  maintainers:
+    - jaka@x-truder.net
+    - zimbatm@zimbatm.com
+    - diego.o.lelis@gmail.com
+    - eric@ericb.me
+  licenses:
+    - Apache-2.0
 - repo: liguros_stable
   srcname: sys-cluster/kops-bin
   visiblename: sys-cluster/kops-bin
@@ -465,20 +507,18 @@
     - eric@ericb.me
   licenses:
     - Apache-2.0
-- repo: nix_stable_24_11
-  srcname: kops_1_30
-  visiblename: kops
-  version: 1.30.1
-  origversion: null
+- repo: vaur
+  srcname: kops-beta-bin
+  binname: kops-beta-bin
+  visiblename: kops-beta-bin
+  version: v1.37.0_alpha1
+  origversion: v1.37.0_alpha.1-1
   status: outdated
-  summary: Easiest way to get a production Kubernetes up and running
+  summary: Kubernetes Operations Prerelease builds - Production Grade K8s Installation, Upgrades, and Management
   maintainers:
-    - jaka@x-truder.net
-    - zimbatm@zimbatm.com
-    - diego.o.lelis@gmail.com
-    - eric@ericb.me
+    - lerentis@aur
   licenses:
-    - Apache-2.0
+    - Apache
 - repo: nix_stable_25_05
   srcname: kops
   visiblename: kops
@@ -549,34 +589,6 @@
     - eric@ericb.me
   licenses:
     - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: kops_1_31
-  visiblename: kops
-  version: 1.31.0
-  origversion: null
-  status: legacy
-  summary: Easiest way to get a production Kubernetes up and running
-  maintainers:
-    - jaka@x-truder.net
-    - zimbatm@zimbatm.com
-    - diego.o.lelis@gmail.com
-    - eric@ericb.me
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: kops_1_32
-  visiblename: kops
-  version: 1.32.1
-  origversion: null
-  status: legacy
-  summary: Easiest way to get a production Kubernetes up and running
-  maintainers:
-    - jaka@x-truder.net
-    - zimbatm@zimbatm.com
-    - diego.o.lelis@gmail.com
-    - eric@ericb.me
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_26_05
   srcname: kops
   visiblename: kops
@@ -625,6 +637,18 @@
     - eric@ericb.me
   licenses:
     - Apache-2.0
+- repo: vaur
+  srcname: kops-bin
+  binname: kops-bin
+  visiblename: kops-bin
+  version: v1.37.0
+  origversion: v1.37.0-1
+  status: outdated
+  summary: Kubernetes Operations (kOps) - Production Grade K8s Installation, Upgrades, and Management
+  maintainers:
+    - lerentis@aur
+  licenses:
+    - Apache
 - repo: nix_stable_26_11
   srcname: kops
   visiblename: kops
@@ -743,6 +767,42 @@
     - APL
   categories:
     - extra/base
+- repo: vaur
+  srcname: kops
+  binname: kops
+  visiblename: kops
+  version: 1.37.0
+  origversion: 1.37.0-1
+  status: newest
+  summary: Kubernetes Operations - Production Grade K8s Installation, Upgrades, and Management (build from src)
+  maintainers:
+    - 9numbernine9@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: kops-git
+  binname: kops-git
+  visiblename: kops-git
+  version: 1.25.0.alpha.2.r85.g429ebecdca
+  origversion: 1.25.0.alpha.2.r85.g429ebecdca-6
+  status: rolling
+  summary: Kubernetes Operations (kops) - Production Grade K8s Installation, Upgrades, and Management. (git version)
+  maintainers:
+    - dissonant@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: kops21-bin
+  binname: kops21-bin
+  visiblename: kops21-bin
+  version: v1.21.4
+  origversion: v1.21.4-1
+  status: outdated
+  summary: Kubernetes Operations 1.21 version (kOps) - Production Grade K8s Installation, Upgrades, and Management
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - Apache
 - repo: void_x86_64
   subrepo: x86_64
   srcname: kops
