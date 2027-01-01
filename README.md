@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,747 · **Forks**: 4,714 · **Open issues**: 5,385 · **Contributors**: 1,528
+- **Stars**: 16,746 · **Forks**: 4,714 · **Open issues**: 5,386 · **Contributors**: 1,528
 
 ## Totals (cumulative)
 
-- **Releases**: 241 · **Merged PRs**: 11985 · **Open PRs**: 65 · **Closed issues**: 5299 · **Open issues**: 86 · **Commits**: 25105
+- **Releases**: 241 · **Merged PRs**: 11985 · **Open PRs**: 66 · **Closed issues**: 5299 · **Open issues**: 87 · **Commits**: 25105
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 81 | 31 | 3 | 9 | 176 |
-| last60d | 2026-11-01 | 2 | 211 | 39 | 8 | 13 | 387 |
-| 90d | 2026-10-02 | 2 | 310 | 45 | 11 | 16 | 573 |
-| last180d | 2026-07-04 | 8 | 552 | 58 | 24 | 20 | 1137 |
-| 360d | 2026-01-05 | 17 | 1109 | 65 | 69 | 22 | 2229 |
-| last720d | 2025-01-10 | 32 | 1585 | 65 | 188 | 24 | 3144 |
+| 30d | 2026-12-02 | 0 | 80 | 32 | 3 | 10 | 176 |
+| last60d | 2026-11-02 | 2 | 202 | 40 | 8 | 14 | 387 |
+| 90d | 2026-10-03 | 2 | 309 | 46 | 11 | 17 | 573 |
+| last180d | 2026-07-05 | 8 | 546 | 59 | 24 | 21 | 1137 |
+| 360d | 2026-01-06 | 17 | 1109 | 66 | 69 | 23 | 2229 |
+| last720d | 2025-01-11 | 32 | 1584 | 66 | 188 | 25 | 3135 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for kops lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:10:46Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:36:22Z._
